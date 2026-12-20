@@ -9,8 +9,12 @@
   # Use the systemd-boot EFI boot loader.
   #boot.loader.systemd-boot.enable = true;
   #boot.loader.efi.canTouchEfiVariables = true;
+
+  # VM guest integration
   boot.loader.grub.enable = true;
   boot.loader.grub.device = "/dev/vda";
+  services.qemuGuest.enable = true;
+  services.spice-vdagentd.enable = true;
 
   networking.hostName = "nixos-vm"; # Define your hostname.
 
@@ -89,6 +93,7 @@
     btop
     curl
     ripgrep
+    spice-vdagent
     
     #Thumbnail support
     gdk-pixbuf

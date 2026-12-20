@@ -97,7 +97,6 @@
       i3Support = true;
     })
     rofi
-    picom
     feh
     brightnessctl
     playerctl
@@ -196,8 +195,6 @@
       recursive = true;
       executable = true;
     };
-
-    "picom/picom.conf".source = ./dotfiles/picom/picom.conf;
 
     # Application configurations
     "kitty/kitty.conf".source = ./dotfiles/kitty/kitty.conf;

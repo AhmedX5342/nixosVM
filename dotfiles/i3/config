@@ -330,8 +330,8 @@ bindsym $mod+x exec copyq toggle
 # Screenshots
 bindsym Print exec flameshot gui --clipboard --path "$HOME/Pictures/screenshots"
 
-# Fade animations using picom
-exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
+# Fade animations using picom (DON'T run picom in vm)
+# exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
 
 # Toggle grayscale screen filter
 #bindsym Mod4+g exec --no-startup-id ~/bash-scripts/toggle-grayscale.sh
