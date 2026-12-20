@@ -1,0 +1,86 @@
+configuration { show-icons: false; }
+
+@import "../shared/colors.rasi"
+
+* { font: "JetBrainsMono Nerd Font 11"; }
+
+window {
+    transparency:     "real";
+    location:         center;
+    anchor:           center;
+    width:            440px;
+    border:           2px solid;
+    border-color:     @selected;
+    border-radius:    14px;
+    background-color: @background;
+}
+mainbox {
+    padding:          24px;
+    spacing:          16px;
+    background-color: transparent;
+    children:         [ "inputbar", "message", "listview" ];
+}
+inputbar {
+    padding:          12px 14px;
+    spacing:          12px;
+    border:           1px solid;
+    border-color:     @background-alt;
+    border-radius:    9px;
+    background-color: @background-alt;
+    children:         [ "textbox-prompt-colon", "prompt" ];
+}
+textbox-prompt-colon {
+    expand:           false;
+    str:              "󰕾 ";
+    text-color:       @selected;
+    background-color: transparent;
+}
+prompt {
+    text-color:       @foreground;
+    background-color: transparent;
+}
+message {
+    padding:          0px 2px;
+    background-color: transparent;
+}
+textbox {
+    text-color:       @foreground;
+    background-color: transparent;
+}
+error-message {
+    padding:          24px;
+    background-color: @background;
+}
+listview {
+    columns:          1;
+    lines:            5;
+    dynamic:          true;
+    fixed-height:     false;
+    cycle:            true;
+    scrollbar:        false;
+    spacing:          4px;
+    background-color: transparent;
+}
+element {
+    padding:          10px 12px;
+    border-radius:    9px;
+    background-color: transparent;
+    text-color:       @foreground;
+    cursor:           pointer;
+}
+element selected {
+    background-color: @selected;
+    text-color:       @background;
+}
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    cursor:           inherit;
+    vertical-align:   0.5;
+}
+/*
+USE_ICON=NO
+*/
+element normal.active, element alternate.active { text-color: @active; }
+element normal.urgent, element alternate.urgent { text-color: @urgent; }
+element selected.active, element selected.urgent { background-color: @selected; text-color: @background; }
