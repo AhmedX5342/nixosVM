@@ -120,10 +120,6 @@
     # Development
     vscode
     nodejs
-    unstablePkgs.neovim
-    unstablePkgs.tree-sitter
-    pkgs.gcc
-    pkgs.gnumake
     pkgs.curl
     pkgs.git
 
@@ -199,12 +195,6 @@
     # Application configurations
     "kitty/kitty.conf".source = ./dotfiles/kitty/kitty.conf;
     "alacritty/alacritty.toml".source = ./dotfiles/alacritty/alacritty.toml;
-
-    # Neovim configuration directory
-    "nvim" = {
-      source = ./dotfiles/nvim;
-      recursive = true;
-    };
 
     # Atuin configuration
     "atuin/config.toml".source = ./dotfiles/atuin/config.toml;
