@@ -81,9 +81,9 @@ bindsym F10 exec ~/.config/rofi/bluetooth/bluetooth.sh
 bindsym F11 exec ~/.config/rofi/wifi/wifi.sh
 bindsym F12 exec ~/.config/rofi/powermenu/powermenu.sh
 
-# Updated keybinds for brave, vscode, thunar, rofi, terminal, and closing window (using the caps mod key)
+# Updated keybinds for firefox, vscode, thunar, rofi, terminal, and closing window (using the caps mod key)
 bindsym $caps+f exec --no-startup-id thunar
-bindsym $caps+g exec --no-startup-id brave
+bindsym $caps+g exec --no-startup-id firefox
 bindsym $caps+r exec --no-startup-id code
 bindsym $caps+t exec --no-startup-id p3x-onenote
 
