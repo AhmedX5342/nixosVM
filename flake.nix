@@ -12,7 +12,7 @@
 	};
 
 	outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ... }: {
-		nixosConfigurations.nixos-ahmed = nixpkgs.lib.nixosSystem {
+		nixosConfigurations.nixos-vm = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 
 			modules = [
